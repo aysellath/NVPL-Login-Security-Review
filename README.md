@@ -177,7 +177,6 @@ baxımdan mənasız edir.
 -   Buraxılış və sorğuların izlənməsi üçün brauzerin Network paneli
 -   SQLite
 -   CrackStation
--   Sequelize
 -   bcrypt
 -   Express rate limit
 
